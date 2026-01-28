@@ -1,0 +1,10 @@
+[
+    {
+      "Total Hospital Beds": 500,
+      "Available Hospital Beds": 150,
+      "Total ICU Beds": 50,
+      "Available ICU Beds": 15,
+      "Population 65+": 20000,
+      "Adult Population": 100000
+    }
+  ]
